@@ -18,3 +18,10 @@ Qrafik seçilmiş dövrü əhatə edir. Kartlar son ayı əvvəlki ayla müqayis
 ## Texnologiya
 
 HTML, CSS, JavaScript və SVG. Yerli istifadə üçün `index.html` faylını brauzerdə açın. GitHub layihələrinin siyahısını yeniləmək üçün internet bağlantısı lazımdır.
+
+
+## SAP MM / FI simulyasiyası
+
+[Excel hesabatı](./SAP-Procurement.xlsx) · [Power BI layihəsi](./Procurement-PowerBI.zip)
+
+120 şərti sifariş üzrə 89 tam və vaxtında çatdırılma (74,17%), 17 yoxlanmalı faktura və 1 222 AZN xalis fərq. Bu məlumat dəsti yuxarıdakı panellərdən ayrıdır. Excel-də Orders vərəqini, Power BI Desktop-da arxivi açdıqdan sonra Procurement.pbip faylını açın və Refresh seçin. SAP bağlantısı tələb olunmur.
